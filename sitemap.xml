@@ -1,8 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://miracleyang.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://miracleyang.com/</loc><lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/"/></url>
+  <url><loc>https://miracleyang.com/zh/</loc><lastmod>2026-11-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/"/></url>
+  <url><loc>https://miracleyang.com/notes/break-local-dilemmas/</loc><lastmod>2026-05-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/notes/break-local-dilemmas/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/notes/break-local-dilemmas/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/notes/break-local-dilemmas/"/></url>
+  <url><loc>https://miracleyang.com/zh/notes/break-local-dilemmas/</loc><lastmod>2026-05-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/notes/break-local-dilemmas/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/notes/break-local-dilemmas/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/notes/break-local-dilemmas/"/></url>
+  <url><loc>https://miracleyang.com/notes/becoming-better-and-stronger/</loc><lastmod>2026-04-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/notes/becoming-better-and-stronger/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/notes/becoming-better-and-stronger/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/notes/becoming-better-and-stronger/"/></url>
+  <url><loc>https://miracleyang.com/zh/notes/becoming-better-and-stronger/</loc><lastmod>2026-04-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://miracleyang.com/notes/becoming-better-and-stronger/"/><xhtml:link rel="alternate" hreflang="zh" href="https://miracleyang.com/zh/notes/becoming-better-and-stronger/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://miracleyang.com/notes/becoming-better-and-stronger/"/></url>
 </urlset>

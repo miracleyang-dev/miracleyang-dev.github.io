@@ -1,0 +1,38 @@
+{
+  "notes": [
+    {
+      "slug": "break-local-dilemmas",
+      "date": "2026-05-18",
+      "tags": [
+        { "en": "Optimization", "zh": "优化" },
+        { "en": "Life", "zh": "生活" }
+      ],
+      "title": { "en": "Break Local Dilemmas, Seek a Broader Life", "zh": "破局部之困，寻全局人生" },
+      "summary": {
+        "en": "Treating goals like optimization reframes life as a search beyond immediate local optima, while keeping the limits of the metaphor in view.",
+        "zh": "将目标视作优化问题，提醒自己不被眼前的局部最优束缚，同时也留意这一类比的边界。"
+      },
+      "content": {
+        "en": "By chance, I realized that the pursuit of goals can be regarded as an optimization problem. Stochastic Gradient Descent is one of my favorite algorithms.\n\nWe often settle for the status quo and follow fixed routines. Even if we keep improving, we may remain near a local optimum and miss better possibilities elsewhere.\n\nSGD introduces stochasticity into each update. In non-convex problems, this can help exploration and escape from shallow local solutions, although it does not guarantee a global optimum. Life is not literally an optimization problem, but the metaphor reminds me to keep exploring rather than treat a familiar routine as the only possibility.\n\nI want to adjust my direction through deliberate attempts and choices, while accepting that exploration has costs. There is no single fixed trajectory. Rich experiences may help me recognize a way of living that suits me better.",
+        "zh": "偶然想到，可以把对目标的追求看作一个优化问题。随机梯度下降是我很喜欢的算法之一。\n\n我们常常安于现状，按照固定思路生活。即使一直在变好，也可能只是停留在某个局部最优附近，错过其他更合适的可能。\n\n随机梯度下降在每次更新中引入随机性。在非凸问题里，这种随机性有时能帮助探索并跳出较浅的局部解，但它并不保证找到全局最优。人生当然不是一个真正的优化问题，不过这个类比提醒我：不要因为熟悉和安稳，就把眼前的路径当作唯一答案。\n\n我希望通过有意识的尝试和选择调整方向，同时承认探索本身也有成本。人生没有唯一固定的轨迹，更丰富的经历或许能帮助我辨认更适合自己的生活方式。"
+      }
+    },
+    {
+      "slug": "becoming-better-and-stronger",
+      "date": "2026-04-18",
+      "tags": [
+        { "en": "Growth", "zh": "成长" },
+        { "en": "Cognition", "zh": "认知" }
+      ],
+      "title": { "en": "How to Become Better and Stronger", "zh": "如何让自己变得越来越厉害" },
+      "summary": {
+        "en": "Seven principles for continued growth, independent judgement and a steadier response to uncertainty.",
+        "zh": "关于持续成长、独立判断，以及更稳定地回应不确定性的七条原则。"
+      },
+      "content": {
+        "en": "1. Do not be confined by grand narratives; keep your own agency.\n\n2. Try to learn from what happens, without assuming that every event is inherently beneficial.\n\n3. Respect statistical patterns, while leaving room for individual variation.\n\n4. Keep moving in environments with little or even negative feedback, and calmly accept life's uncertainty.\n\n5. Consciously control my input.\n\n6. Become the person a chosen responsibility requires, and bear its due costs willingly.\n\n7. Keep renewing, revising and growing by examining my own assumptions.\n\nThese are principles I return to as I try to become more independent, deliberate and resilient. I may revise them as my understanding develops.",
+        "zh": "1. 不被宏大叙事束缚，守住自己的主体性。\n\n2. 尝试从发生的事情中学习，但不预设每件事天然都有利于自己。\n\n3. 尊重统计规律，同时为个体差异保留空间。\n\n4. 能够在缺少反馈、甚至只有负反馈的环境里继续前行，并坦然接受人生的不确定性。\n\n5. 有意识地控制自己的输入。\n\n6. 成为所选责任需要的人，并愿意承担相应的代价。\n\n7. 通过检查自己的假设，持续更新、修正与成长。\n\n这些是我在尝试变得更独立、更自觉、更有韧性时会反复回到的原则。随着理解变化，我也可能继续修订它们。"
+      }
+    }
+  ]
+}

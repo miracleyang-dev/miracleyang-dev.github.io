@@ -1,0 +1,48 @@
+{
+  "projects": [
+    {
+      "name": "whu-math-guide",
+      "date": { "en": "2025 — 2026", "zh": "2025 — 2026" },
+      "category": { "en": "Open educational resources", "zh": "开放学习资源" },
+      "title": { "en": "WHU Math Guide", "zh": "武大数学学习指南" },
+      "description": {
+        "en": "Initiated and maintained a collaborative mathematics study guide for Wuhan University students. Coordinated contributors, allocated writing tasks, wrote sections, and reviewed materials for clarity and consistency.",
+        "zh": "发起并维护面向武汉大学学生的协作数学学习指南，协调贡献者、分配写作任务、撰写部分章节，并审校内容的清晰度与一致性。"
+      },
+      "url": "https://github.com/miracleyang-dev/whu-math-guide"
+    },
+    {
+      "name": "numerical-solutions",
+      "date": "2025",
+      "category": { "en": "Computational mathematics", "zh": "计算数学" },
+      "title": { "en": "Numerical Solutions", "zh": "数值线性代数题解" },
+      "description": {
+        "en": "A TeX-based collection of classic problems and solutions in numerical linear algebra, developed alongside computational mathematics coursework.",
+        "zh": "结合计算数学课程整理的数值线性代数经典问题与解答，使用 TeX 编写。"
+      },
+      "url": "https://github.com/miracleyang-dev/numerical-solutions"
+    },
+    {
+      "name": "basic-algorithms",
+      "date": { "en": "2025 — 2026", "zh": "2025 — 2026" },
+      "category": { "en": "Algorithms", "zh": "算法" },
+      "title": { "en": "Basic Algorithms", "zh": "基础算法笔记与实现" },
+      "description": {
+        "en": "Notes and implementations of common intermediate-to-advanced algorithms, primarily in C++, developed through deliberate practice and competition preparation.",
+        "zh": "以 C++ 为主整理的常见中高级算法笔记与实现，来源于持续练习和竞赛准备。"
+      },
+      "url": "https://github.com/miracleyang-dev/basic-algorithms"
+    },
+    {
+      "name": "kaggle-practice-notebooks",
+      "date": "2026",
+      "category": { "en": "Machine-learning practice", "zh": "机器学习实践" },
+      "title": { "en": "Kaggle Practice Notebooks", "zh": "Kaggle 练习笔记本" },
+      "description": {
+        "en": "A collection of notebooks for beginner competitions and the Playground Series, focused on practical experimentation and retrospective analysis.",
+        "zh": "涵盖入门比赛与 Playground Series 的笔记本合集，侧重实践实验与复盘。"
+      },
+      "url": "https://github.com/miracleyang-dev/kaggle-practice-notebooks"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>杨永豪 — 随笔</title><link>https://miracleyang.com/zh/</link><atom:link href="https://miracleyang.com/feed.zh.xml" rel="self" type="application/rss+xml"/>
+<description>杨永豪的学术个人主页，研究生成模型、统计机器学习、项目与随笔。</description><language>zh-CN</language><lastBuildDate>Wed, 25 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <item><title>破局部之困，寻全局人生</title><link>https://miracleyang.com/zh/notes/break-local-dilemmas/</link><guid isPermaLink="true">https://miracleyang.com/zh/notes/break-local-dilemmas/</guid><pubDate>Mon, 18 May 2026 00:00:00 +0000</pubDate><description>将目标视作优化问题，提醒自己不被眼前的局部最优束缚，同时也留意这一类比的边界。</description></item>
+    <item><title>如何让自己变得越来越厉害</title><link>https://miracleyang.com/zh/notes/becoming-better-and-stronger/</link><guid isPermaLink="true">https://miracleyang.com/zh/notes/becoming-better-and-stronger/</guid><pubDate>Sat, 18 Apr 2026 00:00:00 +0000</pubDate><description>关于持续成长、独立判断，以及更稳定地回应不确定性的七条原则。</description></item>
+</channel></rss>

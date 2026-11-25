@@ -1,3 +1,4 @@
+# Public academic content for search engines and AI agents.
 User-agent: *
 Allow: /
 

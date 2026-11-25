@@ -1,0 +1,110 @@
+{
+  "publication": {
+    "type": { "en": "Public preprint · Not peer-reviewed", "zh": "公开预印本 · 未经同行评审" },
+    "title": {
+      "en": "Gender Antagonism Detection in Chinese Social Media: Multi-Feature Fusion with LLM-Assisted Label Cleaning",
+      "zh": "中文社交媒体性别对立检测：多特征融合与大语言模型辅助的标签清理"
+    },
+    "author": "Yonghao Yang",
+    "date": "2026.07.01",
+    "venue": "Zenodo · Version 1.0",
+    "citation": "Yang, Y. (2026). Gender Antagonism Detection in Chinese Social Media: Multi-Feature Fusion with LLM-Assisted Label Cleaning (Version v1.0) [Preprint]. Zenodo.",
+    "doi": "https://doi.org/10.5281/zenodo.21104764"
+  },
+  "research": [
+    {
+      "id": "generative-models",
+      "date": { "en": "Jul — Aug 2026", "zh": "2026.07 — 2026.08" },
+      "status": { "en": "Independent study", "zh": "独立学习" },
+      "title": { "en": "Score, Flow & Diffusion Models", "zh": "分数模型、流模型与扩散模型" },
+      "summary": {
+        "en": "An independent study tracing how denoising objectives are derived under different modelling assumptions, and how their continuous-time formulations connect to implementable samplers. This was small-scale study and reproduction, not a claimed novel research contribution.",
+        "zh": "通过独立学习梳理不同建模假设下去噪目标的推导，以及连续时间形式与可实现采样器之间的联系。本项目属于小规模学习与复现，不作为原创研究贡献表述。"
+      },
+      "details": [
+        {
+          "en": "Read NCSN, DDPM, Score-SDE, Flow Matching and Drifting, checking the derivations against the original papers.",
+          "zh": "研读 NCSN、DDPM、Score-SDE、Flow Matching 与 Drifting，并对照原论文检查推导。"
+        },
+        {
+          "en": "Worked through forward and reverse-time SDEs, the probability-flow ODE and the continuity equation.",
+          "zh": "推导前向与反向随机微分方程、概率流常微分方程及连续性方程。"
+        },
+        {
+          "en": "Implemented one- and two-dimensional toy samplers using Euler–Maruyama and probability-flow ODE methods, comparing discretisation error and sampling cost.",
+          "zh": "实现一维和二维玩具采样器，使用 Euler–Maruyama 与概率流 ODE 方法比较离散误差和采样成本。"
+        }
+      ],
+      "keywords": { "en": "Score SDE · Flow Matching · Numerical sampling", "zh": "分数随机微分方程 · 流匹配 · 数值采样" }
+    },
+    {
+      "id": "chinese-nlp",
+      "date": { "en": "Feb — Apr 2026", "zh": "2026.02 — 2026.04" },
+      "status": { "en": "Research project · Sole-author preprint", "zh": "研究项目 · 独立作者预印本" },
+      "title": { "en": "Gender Antagonism Detection in Chinese Social Media", "zh": "中文社交媒体性别对立检测" },
+      "summary": {
+        "en": "Built a reproducible SWSR pipeline and examined how annotation quality, phonetic and orthographic features, and classifier choice affect macro-F1. The work treats model-assisted relabelling as a source of annotation risk rather than automatically as ground truth.",
+        "zh": "构建可复现的 SWSR 实验流程，研究标注质量、拼音与字形特征以及分类器选择对宏平均 F1 的影响。项目将模型辅助重标注视为需要验证的标注风险，而不是直接当作真实标签。"
+      },
+      "details": [
+        {
+          "en": "Benchmarked N-gram, RNN, LSTM, Transformer and BERT models using normalisation, stratified splits, fixed seeds and feature ablations.",
+          "zh": "在文本规范化、分层划分、固定随机种子和特征消融的统一条件下，比较 N-gram、RNN、LSTM、Transformer 与 BERT。"
+        },
+        {
+          "en": "Used three LLMs to re-annotate samples with majority-vote arbitration, then compared evaluation protocols. The manuscript reports BERT macro-F1 rising from 0.7824 to 0.9007 on the cleaned-label evaluation; scores under different label protocols are not assumed to be directly comparable.",
+          "zh": "使用三个大语言模型重标注样本并以多数投票仲裁，随后比较不同评估协议。手稿报告在清洗标签评估下，BERT 宏平均 F1 从 0.7824 提升至 0.9007；不同标签协议下的分数不被视为可直接比较。"
+        },
+        {
+          "en": "Designed CMLG, combining CKBERT, BGE, pinyin and Wubi embeddings through additive attention and a bidirectional GRU.",
+          "zh": "设计 CMLG，将 CKBERT、BGE、拼音与五笔嵌入通过加性注意力和双向 GRU 融合。"
+        }
+      ],
+      "keywords": { "en": "Chinese NLP · Data quality · Multi-feature fusion", "zh": "中文自然语言处理 · 数据质量 · 多特征融合" },
+      "link": "https://doi.org/10.5281/zenodo.21104764",
+      "linkLabel": { "en": "Read the preprint", "zh": "阅读预印本" }
+    },
+    {
+      "id": "spatial-multiomics",
+      "date": { "en": "Oct 2025 — Jan 2026", "zh": "2025.10 — 2026.01" },
+      "status": { "en": "Research training", "zh": "科研训练" },
+      "title": { "en": "Deep Learning for Spatial Multi-omics", "zh": "面向空间多组学的深度学习" },
+      "summary": {
+        "en": "Studied how neural networks represent biological measurements and spatial relationships, with an emphasis on shared evaluation pipelines and the failure modes that can be hidden by headline metrics.",
+        "zh": "研究神经网络如何表示生物测量与空间关系，重点关注统一评估流程，以及单一指标可能掩盖的失败模式。"
+      },
+      "details": [
+        {
+          "en": "Reviewed ResNet, GNN, VAE and GAN approaches, together with self-supervised, contrastive and distillation objectives.",
+          "zh": "调研 ResNet、图神经网络、变分自编码器与生成对抗网络，以及自监督、对比学习和蒸馏目标。"
+        },
+        {
+          "en": "Reproduced selected methods in a shared PyTorch data and training pipeline, documenting deviations from reported metrics and their plausible causes.",
+          "zh": "在统一的 PyTorch 数据与训练流程中复现所选方法，记录指标与原文报告的差异及可能原因。"
+        },
+        {
+          "en": "Compared methods on single-cell and bulk RNA-sequencing tasks under shared splits and evaluation code.",
+          "zh": "在相同数据划分和评估代码下，比较方法在单细胞与 bulk RNA 测序任务上的表现。"
+        }
+      ],
+      "keywords": { "en": "Representation learning · Reproducibility · Model evaluation", "zh": "表示学习 · 可复现性 · 模型评估" }
+    },
+    {
+      "id": "undergraduate-thesis",
+      "date": { "en": "Planned", "zh": "计划中" },
+      "status": { "en": "Proposed undergraduate thesis", "zh": "拟开展的本科毕业设计" },
+      "title": { "en": "Latent-Space Diffusion and Flow Matching", "zh": "潜空间扩散与流匹配" },
+      "summary": {
+        "en": "A planned study of representation design and efficient sampling for image generation. The proposed work will examine latent dimension, regularisation and prior choices, and compare numerical solvers under controlled evaluation. No completed results are claimed.",
+        "zh": "拟研究图像生成中的表示设计与高效采样，考察潜在维度、正则化和先验选择，并在受控评估下比较数值求解器。目前不宣称任何已完成结果。"
+      },
+      "details": [
+        {
+          "en": "Longer-term direction: efficient and reliable diffusion language models with uncertainty-guided allocation of denoising computation.",
+          "zh": "长期方向：高效、可靠的扩散语言模型，并利用不确定性指导去噪计算资源分配。"
+        }
+      ],
+      "keywords": { "en": "Latent representations · Efficient sampling · Controlled evaluation", "zh": "潜在表示 · 高效采样 · 受控评估" }
+    }
+  ]
+}

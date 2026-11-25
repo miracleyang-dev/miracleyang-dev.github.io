@@ -1,0 +1,108 @@
+{
+  "site": {
+    "lastUpdate": "2026-11-25",
+    "cv": "database/documents/Yonghao_Yang_CV_202610.pdf"
+  },
+  "person": {
+    "name": { "en": "Yonghao Yang", "zh": "杨永豪" },
+    "headline": {
+      "en": "Data science undergraduate studying the statistical foundations and efficient inference of generative models.",
+      "zh": "数据科学本科生，关注生成模型的统计基础与高效推理。"
+    },
+    "current": {
+      "en": "Final-year BSc student in Data Science and Big Data Technology, School of Mathematics and Statistics, Wuhan University.",
+      "zh": "武汉大学数学与统计学院数据科学与大数据技术专业本科四年级。"
+    },
+    "next": {
+      "en": "PhD in Statistics at The Chinese University of Hong Kong, intended 2027 entry. Supervisor support confirmed; formal admission is in progress.",
+      "zh": "拟于 2027 年进入香港中文大学统计学博士项目；目前已获导师支持，正式录取流程仍在进行中。"
+    },
+    "intro": [
+      {
+        "en": "I am interested in how probabilistic descriptions of generative models become dependable numerical algorithms. My current interests include diffusion and flow-based models, diffusion language models, uncertainty-aware inference, and the trade-off between generation quality and computational cost.",
+        "zh": "我关注生成模型的概率描述如何转化为可靠的数值算法。目前的研究兴趣包括扩散与流模型、扩散语言模型、不确定性感知推理，以及生成质量与计算成本之间的权衡。"
+      },
+      {
+        "en": "My preparation combines mathematical training with empirical machine-learning work. Through projects in spatial multi-omics and Chinese text classification, and an independent study of score-based and flow-based generative models, I have learned to examine assumptions, build controlled comparisons, and distinguish a promising idea from evidence that supports it.",
+        "zh": "我的训练同时包含数学基础与机器学习实践。通过空间多组学、中文文本分类项目，以及对分数模型和流式生成模型的独立学习，我逐渐形成了检查假设、开展受控比较，并区分“有前景的想法”与“有证据支持的结论”的研究习惯。"
+      }
+    ],
+    "email": "2023302061214@whu.edu.cn",
+    "github": "https://github.com/miracleyang-dev"
+  },
+  "interests": [
+    { "en": "Generative Models", "zh": "生成模型" },
+    { "en": "Diffusion Language Models", "zh": "扩散语言模型" },
+    { "en": "Statistical Machine Learning", "zh": "统计机器学习" },
+    { "en": "Efficient Inference", "zh": "高效推理" }
+  ],
+  "facts": [
+    {
+      "value": "1 / 63",
+      "label": { "en": "Major rank", "zh": "专业排名" }
+    },
+    {
+      "value": "93.8 / 100",
+      "label": { "en": "Major average · 3.92 / 4.0", "zh": "专业均分 · 专业 GPA 3.92 / 4.0" }
+    },
+    {
+      "value": "2025",
+      "label": { "en": "National Scholarship", "zh": "国家奖学金" }
+    }
+  ],
+  "education": [
+    {
+      "period": { "en": "2023 — 2027 expected", "zh": "2023 — 预计 2027 年毕业" },
+      "school": { "en": "Wuhan University", "zh": "武汉大学" },
+      "degree": {
+        "en": "BSc in Data Science and Big Data Technology, School of Mathematics and Statistics",
+        "zh": "数学与统计学院，数据科学与大数据技术专业，理学学士"
+      },
+      "detail": {
+        "en": "Overall GPA: 3.89 / 4.0 · Major GPA: 3.92 / 4.0 · Major rank: 1 / 63. Coursework includes Probability (99), Statistics (97), Numerical Analysis (100), Real Analysis (94), and Neural Networks.",
+        "zh": "累计 GPA：3.89 / 4.0；专业 GPA：3.92 / 4.0；专业排名：1 / 63。课程包括概率论（99）、数理统计（97）、数值分析（100）、实变函数（94）与神经网络等。"
+      }
+    },
+    {
+      "period": { "en": "Intended 2027 entry", "zh": "拟于 2027 年入学" },
+      "school": { "en": "The Chinese University of Hong Kong", "zh": "香港中文大学" },
+      "degree": { "en": "PhD in Statistics", "zh": "统计学博士项目" },
+      "detail": {
+        "en": "Supervisor support confirmed; formal admission is in progress. This is not yet presented as a completed admission.",
+        "zh": "已获导师支持，正式录取流程进行中；此处不作为已录取经历表述。"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "date": "2026.10",
+      "title": { "en": "Three-Good Student Award", "zh": "三好学生" },
+      "issuer": { "en": "Wuhan University", "zh": "武汉大学" }
+    },
+    {
+      "date": "2026.07",
+      "title": { "en": "National First Prize, 18th CSEE Cup Electrical Mathematical Modeling Contest", "zh": "第十八届“电工杯”全国大学生电工数学建模竞赛国家一等奖" },
+      "issuer": { "en": "Chinese Society for Electrical Engineering", "zh": "中国电机工程学会" }
+    },
+    {
+      "date": "2025.12",
+      "title": { "en": "National Scholarship for Undergraduate Students, 2024–2025", "zh": "2024—2025 学年度本专科生国家奖学金" },
+      "issuer": { "en": "Ministry of Education of the People's Republic of China", "zh": "中华人民共和国教育部" }
+    },
+    {
+      "date": "2025.10",
+      "title": { "en": "First-Class Academic Scholarship & Outstanding Student", "zh": "一等学业奖学金、优秀学生" },
+      "issuer": { "en": "Wuhan University", "zh": "武汉大学" }
+    },
+    {
+      "date": "2025.06",
+      "title": { "en": "National Third Prize, 16th Lanqiao Cup, Python Programming, University Group A", "zh": "第十六届蓝桥杯 Python 程序设计大学 A 组全国三等奖" },
+      "issuer": { "en": "Lanqiao Cup Organizing Committee", "zh": "蓝桥杯大赛组委会" }
+    },
+    {
+      "date": "2025.05",
+      "title": { "en": "Hubei Provincial First Prize, 16th Lanqiao Cup", "zh": "第十六届蓝桥杯湖北赛区一等奖" },
+      "issuer": { "en": "Lanqiao Cup Organizing Committee", "zh": "蓝桥杯大赛组委会" }
+    }
+  ]
+}
