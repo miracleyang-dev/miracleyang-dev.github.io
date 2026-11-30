@@ -333,17 +333,15 @@ html[lang="zh-CN"] .hero h1 { letter-spacing: -0.06em; }
 
 /* Publication */
 .publication-band {
-  background: var(--color-soft);
   padding: 64px 32px 68px;
 }
 .publication-inner { width: min(var(--content-width), 100%); margin-inline: auto; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
 .publication-label { grid-column: 1 / 4; }
 .publication-label h2 { margin: 0; font-family: var(--font-display); font-size: 40px; font-weight: 400; line-height: 1.05; letter-spacing: -0.035em; }
-.publication-type { color: var(--color-muted); }
 .publication-content { grid-column: 4 / 13; }
 .publication-content h3 { max-width: 850px; margin: 0; font-family: var(--font-display); font-size: clamp(28px, 3vw, 40px); font-weight: 400; line-height: 1.2; letter-spacing: -0.027em; }
-.publication-meta { margin: 20px 0 0; color: var(--color-muted); font-size: 13px; }
-.publication-citation { max-width: 800px; margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--color-line); color: var(--color-muted); font-family: var(--font-display); font-size: 17px; line-height: 1.55; }
+.publication-meta { margin: 20px 0 0; font-size: 13px; }
+.publication-citation { max-width: 800px; margin: 22px 0 0; padding-top: 20px; border-top: 1px solid var(--color-line); font-family: var(--font-display); font-size: 17px; line-height: 1.55; }
 .publication-link {
   min-height: 44px;
   display: inline-flex;
@@ -358,7 +356,7 @@ html[lang="zh-CN"] .hero h1 { letter-spacing: -0.06em; }
   text-decoration: none;
   transition: background-color var(--duration-fast) linear, color var(--duration-fast) linear;
 }
-.publication-link:hover { background: var(--color-text); color: var(--color-soft); }
+.publication-link:hover { background: var(--color-text); color: var(--color-background); }
 
 /* Project and note indexes */
 .project-list, .note-list { border-bottom: 1px solid var(--color-line); }
@@ -532,7 +530,7 @@ html[lang="zh-CN"] .hero h1 { letter-spacing: -0.06em; }
   .research-date { margin-bottom: 9px; }
   .research-item h3 { font-size: 27px; }
   .research-summary { font-size: 15px; }
-  .publication-band { padding: 46px 20px 50px; }
+  .publication-band { padding: 46px 0 50px; }
   .publication-content h3 { font-size: 30px; }
   .project-row { grid-template-columns: 1fr 24px; gap: 8px 14px; margin-inline: -10px; padding: 22px 10px; }
   .project-date { grid-column: 1; }
